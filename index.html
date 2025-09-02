@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login Roxo</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+  body {
+    margin:0; font-family:Arial, sans-serif; background:#000;
+    display:flex; justify-content:center; align-items:center; height:100vh;
+  }
+  .login {
+    background:#111; padding:30px; border-radius:12px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.5);
+    width:100%; max-width:320px; color:#fff;
+  }
+  h1 {
+    text-align:center; margin-bottom:20px; color:#a64dff;
+  }
+  label {
+    display:block; margin:12px 0 6px; color:#ccc;
+  }
+  .input-box {
+    position:relative; display:flex; align-items:center;
+  }
+  .input-box i {
+    position:absolute; left:10px; color:#a64dff; font-size:14px;
+  }
+  input {
+    width:100%; padding:10px 10px 10px 32px;
+    border:1px solid #444; border-radius:8px;
+    background:#000; color:#fff; font-size:14px;
+  }
+  input:focus {
+    border-color:#a64dff; outline:none;
+    box-shadow:0 0 5px rgba(166,77,255,0.6);
+  }
+  button {
+    width:100%; padding:10px; margin-top:18px;
+    background:#a64dff; color:#fff; border:none;
+    border-radius:8px; font-size:16px; cursor:pointer;
+  }
+  button:hover { background:#922bff; }
+  .links {
+    text-align:center; margin-top:12px; font-size:14px;
+  }
+  .links a {
+    color:#a64dff; text-decoration:none;
+  }
+  .links a:hover { text-decoration:underline; }
+</style>
+</head>
+<body>
+  <div class="login">
+    <h1><i class="fa-solid fa-lock"></i> Login</h1>
+    <form>
+      <label for="email">E-mail</label>
+      <div class="input-box">
+        <i class="fa-solid fa-envelope"></i>
+        <input type="email" id="email" placeholder="seuemail@exemplo.com" required>
+      </div>
+      <label for="senha">Senha</label>
+      <div class="input-box">
+        <i class="fa-solid fa-key"></i>
+        <input type="password" id="senha" placeholder="Digite sua senha" required>
+      </div>
+      <button type="submit">Entrar</button>
+    </form>
+    <div class="links">
+      <a href="#">Esqueceu a senha?</a> | <a href="#">Criar conta</a>
+    </div>
+  </div>
+</body>
+</html>
